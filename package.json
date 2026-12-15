@@ -1,0 +1,47 @@
+{
+  "name": "social-video-packager-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency local FFmpeg MCP server & CLI packaging videos for YouTube Shorts, Instagram Reels (4:5 cover + loop), X (Twitter) Phoenix native specs & TikTok (-n no-clobber).",
+  "type": "module",
+  "bin": {
+    "social-video-packager-mcp": "./bin/social-video-packager-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "manifest.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node ./bin/social-video-packager-mcp.mjs --mcp",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ffmpeg",
+    "youtube-shorts",
+    "instagram-reels",
+    "twitter",
+    "x-video",
+    "tiktok",
+    "claude-code",
+    "codex",
+    "agent-skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp.git"
+  },
+  "homepage": "https://shortscutai.com/open-source"
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-label="social-video-packager-mcp overview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#141926"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" rx="24" fill="url(#bg)"/>
+  <text x="56" y="72" fill="#60a5fa" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="15" font-weight="700" letter-spacing="2">SOCIAL-VIDEO-PACKAGER-MCP · MIT · ZERO DEPENDENCIES</text>
+  <text x="56" y="124" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="40" font-weight="700">1 Master Video → 4 Compliant Platform Packages</text>
+  <text x="56" y="160" fill="#a1a1aa" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="19">Local FFmpeg MCP Server &amp; CLI for YouTube Shorts, Instagram Reels, X Phoenix &amp; TikTok</text>
+
+  <!-- 4 Platform cards -->
+  <g transform="translate(56, 204)">
+    <rect width="256" height="236" rx="18" fill="#161b28" stroke="#27314a"/>
+    <text x="22" y="42" fill="#f87171" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">YOUTUBE SHORTS</text>
+    <text x="22" y="76" fill="#f5f5f7" font-family="-apple-system,sans-serif" font-size="18" font-weight="600">First-3s Swipe Audit</text>
+    <text x="22" y="112" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• 4-frame 0-3s hook PNG</text>
+    <text x="22" y="138" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• 9:16 + &lt;=60s check</text>
+    <text x="22" y="164" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• Title &lt;=58 chars</text>
+    <text x="22" y="190" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">• Originality clean</text>
+  </g>
+
+  <g transform="translate(334, 204)">
+    <rect width="256" height="236" rx="18" fill="#161b28" stroke="#27314a"/>
+    <text x="22" y="42" fill="#e879f9" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">INSTAGRAM REELS</text>
+    <text x="22" y="76" fill="#f5f5f7" font-family="-apple-system,sans-serif" font-size="18" font-weight="600">Loop + 4:5 Cover</text>
+    <text x="22" y="112" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• Smooth A/V loop MP4</text>
+    <text x="22" y="138" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• 1080×1350 4:5 PNG</text>
+    <text x="22" y="164" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• Strict &lt;=5 hashtags</text>
+    <text x="22" y="190" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">• DM-Send CTA copy</text>
+  </g>
+
+  <g transform="translate(612, 204)">
+    <rect width="256" height="236" rx="18" fill="#161b28" stroke="#27314a"/>
+    <text x="22" y="42" fill="#38bdf8" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">X / TWITTER PHOENIX</text>
+    <text x="22" y="76" fill="#f5f5f7" font-family="-apple-system,sans-serif" font-size="18" font-weight="600">Crisp Native Encode</text>
+    <text x="22" y="112" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• H.264 High yuv420p</text>
+    <text x="22" y="138" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• &lt;=40fps +faststart</text>
+    <text x="22" y="164" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• -14 LUFS &lt;=512MB</text>
+    <text x="22" y="190" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">• Link-free post #1</text>
+  </g>
+
+  <g transform="translate(890, 204)">
+    <rect width="254" height="236" rx="18" fill="#161b28" stroke="#27314a"/>
+    <text x="22" y="42" fill="#fbbf24" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">TIKTOK + SAFETY</text>
+    <text x="22" y="76" fill="#f5f5f7" font-family="-apple-system,sans-serif" font-size="18" font-weight="600">Zero Overwrite (-n)</text>
+    <text x="22" y="112" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• Metadata stripped</text>
+    <text x="22" y="138" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• 0 npm dependencies</text>
+    <text x="22" y="164" fill="#a1a1aa" font-family="ui-monospace,monospace" font-size="13">• 100% local FFmpeg</text>
+    <text x="22" y="190" fill="#34d399" font-family="ui-monospace,monospace" font-size="13">• Claude/Codex MCP</text>
+  </g>
+</svg>

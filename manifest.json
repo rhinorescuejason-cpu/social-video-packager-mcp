@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.2",
+  "name": "social-video-packager-mcp",
+  "display_name": "Social Video Packager MCP (YouTube Shorts, IG Reels & X)",
+  "version": "0.1.0",
+  "description": "Local FFmpeg MCP packaging videos for YouTube Shorts, Instagram Reels (4:5 cover + loop), X Phoenix native specs & TikTok.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/social-video-packager-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/social-video-packager-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "audit_platform_specs", "description": "Audit MP4 against YouTube Shorts, IG Reels, X Phoenix & TikTok specs" },
+    { "name": "pack_x_native_video", "description": "Transcode crisp X/Twitter native video (<=40fps, yuv420p, -14 LUFS)" },
+    { "name": "pack_ig_reels_loop", "description": "Create seamless IG Reels loop + 1080x1350 (4:5) profile cover PNG" },
+    { "name": "audit_shorts_first_3s", "description": "Audit first 3s swipe-away risk & export 4-frame hook strip PNG" },
+    { "name": "generate_platform_copy_pack", "description": "Generate 2026-compliant YouTube, IG (<=5 tags) & X Phoenix copy" }
+  ]
+}
