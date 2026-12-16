@@ -1,5 +1,7 @@
 # social-video-packager-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-social-video-packager-mcp-1a724699/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-social-video-packager-mcp-1a724699)
+
 [![CI](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/actions/workflows/ci.yml)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
