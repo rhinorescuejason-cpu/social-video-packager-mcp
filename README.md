@@ -1,6 +1,7 @@
 # social-video-packager-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/social-video-packager-mcp?style=social)](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/stargazers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
@@ -78,6 +79,10 @@ node ./bin/social-video-packager-mcp.mjs copy-pack --topic "Local FFmpeg QC" --u
 [![social-video-packager-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp)
 
 Official Glama listing & inspection details: https://glama.ai/mcp/servers/rhinorescuejason-cpu/social-video-packager-mcp
+
+## Support
+
+If `social-video-packager-mcp` saved you export time, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/social-video-packager-mcp) — it helps others discover the project!
 
 ## License
 
