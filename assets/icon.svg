@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Social Video Packager MCP">
+  <rect width="128" height="128" rx="26" fill="#0F172A"/>
+  <rect x="20" y="26" width="38" height="76" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="3.5"/>
+  <polygon points="34,54 34,74 50,64" fill="#38BDF8"/>
+  <rect x="70" y="26" width="38" height="34" rx="8" fill="#1E293B" stroke="#22C55E" stroke-width="3.5"/>
+  <rect x="78" y="38" width="22" height="10" rx="3" fill="#22C55E"/>
+  <rect x="70" y="68" width="38" height="34" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="3.5"/>
+  <circle cx="89" cy="85" r="8" fill="#F59E0B"/>
+</svg>

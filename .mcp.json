@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "social-video-packager": {
+      "command": "npx",
+      "args": ["-y", "github:rhinorescuejason-cpu/social-video-packager-mcp", "--mcp"]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "social-video-packager-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency local MIT FFmpeg MCP server & CLI packaging videos for YouTube Shorts (first-3s audit), Instagram Reels (4:5 cover + loop), X Phoenix native specs (<=40fps yuv420p) & TikTok with non-destructive -n writes.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "homepage": "https://shortscutai.com/skills/x-phoenix-native-video-packager",
+  "repository": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp",
+  "license": "MIT",
+  "keywords": ["codex", "mcp", "ffmpeg", "youtube-shorts", "instagram-reels", "tiktok", "x-video", "packaging"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Social Video Packager MCP",
+    "shortDescription": "Package one master video for YouTube Shorts, Instagram Reels (4:5 cover), X native & TikTok",
+    "longDescription": "Zero-dependency MIT local FFmpeg MCP server and CLI (Glama A, Official MCP Registry) with 5 tools: audit_platform_specs, pack_x_native_video, pack_ig_reels_loop, audit_shorts_first_3s, and generate_platform_copy_pack with strict -n no-clobber protection.",
+    "developerName": "ShortsCutAI",
+    "category": "Developer Tools",
+    "capabilities": ["Cross-platform video spec audit", "X Phoenix native video packaging", "Instagram Reels 4:5 cover + loop", "YouTube Shorts first-3s hook audit"],
+    "websiteURL": "https://shortscutai.com/skills/x-phoenix-native-video-packager",
+    "supportURL": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/issues",
+    "privacyPolicyURL": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/blob/main/SECURITY.md",
+    "termsOfServiceURL": "https://github.com/rhinorescuejason-cpu/social-video-packager-mcp/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Audit this MP4 against YouTube Shorts, Instagram Reels, TikTok, and X native video specs.",
+      "Package this master clip for X native upload (<=40fps yuv420p, -14 LUFS) without overwriting the source.",
+      "Run audit_shorts_first_3s to catch opening black frames or leading silence before I publish."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}
